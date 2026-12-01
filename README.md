@@ -1,7 +1,7 @@
 <div align="center">
   <img src="sea_lion_bit.gif" alt="Retro Deniz Aslanı" width="250" />
-  <br><br>
+  <br>
   <a href="https://opanda01.github.io/my-web-site/">
-    <img src="site-preview.png" alt="Yusuf Taha Özkan portfolyosu" width="560" />
+    <img src="visit-tag.png" alt="Web sitemi ziyaret edin" width="65" />
   </a>
 </div>
