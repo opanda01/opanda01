@@ -2,6 +2,6 @@
   <img src="sea_lion_bit.gif" alt="Retro Deniz Aslanı" width="250" />
   <br>
   <a href="https://opanda01.github.io/my-web-site/">
-    <img src="visit-tag.png" alt="Web sitemi ziyaret edin" width="65" />
+    <img src="visit-tag.png" alt="Web sitemi ziyaret edin" width="308" />
   </a>
 </div>
